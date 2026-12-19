@@ -3,9 +3,9 @@
   "specifiers": {
     "jsr:@std/internal@^1.0.14": "1.0.14",
     "jsr:@std/path@1.1.6": "1.1.6",
-    "npm:@takumi-rs/helpers@2.22.1": "2.22.1_preact@11.2.0",
-    "npm:@takumi-rs/wasm@2.22.1": "2.22.1_preact@11.2.0",
-    "npm:preact@11.2.0": "11.2.0"
+    "npm:@takumi-rs/helpers@2.22.1": "2.22.1_preact@11.3.0",
+    "npm:@takumi-rs/wasm@2.22.1": "2.22.1_preact@11.3.0",
+    "npm:preact@11.3.0": "11.3.0"
   },
   "jsr": {
     "@std/internal@1.0.14": {
@@ -19,7 +19,7 @@
     }
   },
   "npm": {
-    "@takumi-rs/helpers@2.22.1_preact@11.2.0": {
+    "@takumi-rs/helpers@2.22.1_preact@11.3.0": {
       "integrity": "sha512-VYJj5sKV3DSDV9Rasl0Jwh3hN+S3j0aSlCabvf3xxIatXHokSM1q4/A9/xTZZ9+s6LDyp0D1Sdn17H8v2syS+g==",
       "dependencies": [
         "preact"
@@ -28,14 +28,14 @@
         "preact"
       ]
     },
-    "@takumi-rs/wasm@2.22.1_preact@11.2.0": {
+    "@takumi-rs/wasm@2.22.1_preact@11.3.0": {
       "integrity": "sha512-d8mr3rpgZ48eTx0kesx8BKVXvDoxtu4Hl3t+2w71tM8mikR/IXPDatTs/t2nOxFWRWCvQaOKwkGfIAqDmi7yVw==",
       "dependencies": [
         "@takumi-rs/helpers"
       ]
     },
-    "preact@11.2.0": {
-      "integrity": "sha512-/HfHI/7N84e6GrWBJ3J280z3mLaRJiDcSvj/A+y/4AbLnND/1UlGHe1sR6oYuTGwId0nP7dqDU9OnLxMPZ7xBg=="
+    "preact@11.3.0": {
+      "integrity": "sha512-wVrk8JgYg6prRFvdGssPI+ZDFNKc5sAlihtovQ/9ZiLYgqctQMGCzlXuPUeYuAO7WwjTPLhvsrD+xMrHZqdKfg=="
     }
   },
   "workspace": {
@@ -43,7 +43,7 @@
       "jsr:@std/path@1.1.6",
       "npm:@takumi-rs/helpers@2.22.1",
       "npm:@takumi-rs/wasm@2.22.1",
-      "npm:preact@11.2.0"
+      "npm:preact@11.3.0"
     ]
   }
 }
